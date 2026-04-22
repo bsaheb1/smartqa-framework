@@ -1,0 +1,2 @@
+# smartqa-framework
+SmartQA_AIPowered_E2E_Testing_Framework
