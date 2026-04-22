@@ -1,0 +1,17 @@
+# Core testing
+pytest==8.3.5
+playwright==1.50.0
+pytest-playwright==0.6.2
+
+# API testing
+requests==2.32.3
+
+# Reporting
+pytest-html==4.1.1
+
+# AI test generation
+anthropic==0.40.0
+
+# Utilities
+pytest-timeout==2.3.1
+python-dotenv==1.0.1

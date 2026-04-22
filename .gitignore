@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Playwright
+test-results/
+playwright-report/
+reports/videos/
+
+# Reports (generated at runtime)
+reports/*.html
+
+# AI generated test files
+ai_testgen/generated_*.py
+ai_testgen/generated_*.feature
+
+# IDE
+.vscode/
+.idea/
+*.swp
